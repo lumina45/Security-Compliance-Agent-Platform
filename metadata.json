@@ -1,0 +1,8 @@
+{
+  "name": "Security Compliance Agent Platform",
+  "description": "An AI Agent platform for creating, managing, and executing automated compliance audits and continuous monitoring for ISO27001, NIST, PCI-DSS, COBIT, SOX, SOC2, and RMiT frameworks with real-time remediation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
